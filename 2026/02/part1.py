@@ -1,3 +1,4 @@
+# part 1
 # input.txt describes the program of the robot
 
 waypoints = "roygbv"
